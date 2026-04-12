@@ -2,8 +2,8 @@
 const dbConfig = {
     host: "servidor-ong.db",
     database: "voluntarios_db",
-    user: "usuario_consulta",
-    access_level: "READ_ONLY" 
+    user: "usuario_admin_web",
+    access_level: "WRITE_ACCESS" 
 };
 
 function enviarDatos() {
